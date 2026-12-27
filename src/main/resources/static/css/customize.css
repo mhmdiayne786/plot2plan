@@ -1,0 +1,284 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    padding: 18px 8%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    text-decoration: none;
+    color: #172554;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #2563eb;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #2563eb;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    color: white;
+    background: linear-gradient(135deg, #172554, #2563eb);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #dbeafe;
+}
+
+/* MAIN */
+
+.customize-container {
+    width: min(1100px, 92%);
+    margin: 45px auto;
+}
+
+/* CARDS */
+
+.custom-card {
+    background: white;
+    padding: 32px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.custom-card h2 {
+    color: #172554;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* FORM */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.input-group label {
+    font-weight: 700;
+    color: #374151;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    background: #ffffff;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* FEATURES */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feature {
+    min-height: 115px;
+    padding: 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+    background: #ffffff;
+}
+
+.feature:hover {
+    border-color: #60a5fa;
+    transform: translateY(-3px);
+}
+
+.feature input {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+}
+
+.feature span {
+    font-size: 17px;
+    font-weight: 700;
+    color: #172554;
+}
+
+.feature small {
+    color: #16a34a;
+    font-weight: 700;
+}
+
+/* COST */
+
+.cost-card {
+    padding: 40px 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #0f766e, #059669);
+    box-shadow: 0 10px 30px rgba(5, 150, 105, 0.25);
+}
+
+.cost-card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cost-label {
+    color: #d1fae5;
+}
+
+#totalCost {
+    margin: 16px 0;
+    font-size: 45px;
+}
+
+.cost-card > p:last-child {
+    color: #ecfdf5;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+
+.next-section {
+    text-align: center;
+    margin: 35px 0 60px;
+}
+
+.next-btn {
+    padding: 17px 32px;
+    border: none;
+    border-radius: 11px;
+    color: white;
+    background: #2563eb;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .form-grid,
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .navbar nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .form-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .custom-card {
+        padding: 22px 17px;
+    }
+
+    .hero {
+        padding: 50px 18px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    #totalCost {
+        font-size: 35px;
+    }
+}
+```

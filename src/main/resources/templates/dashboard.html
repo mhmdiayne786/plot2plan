@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<title>Plot2Plan Dashboard</title>
+
+<link rel="stylesheet" th:href="@{/css/dashboard.css}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Plot2Plan</h2>
+
+<a th:href="@{/}">🏠 Home</a>
+
+<a th:href="@{/dashboard}">📊 Dashboard</a>
+
+<a th:href="@{/upload}">📤 Upload Plot</a>
+
+<a href="/customize"> 🏠 AI Designs</a>
+
+<a th:href="@{/materials}">🧱 Materials</a>
+
+<a th:href="@{/designers}">👷 Designers</a>
+
+<a th:href="@{/about}">ℹ About</a>
+
+<a th:href="@{/contact}">📞 Contact</a>
+
+<a th:href="@{/login}">🚪 Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+
+<h1>Welcome to Plot2Plan 👋</h1>
+
+<p>Design smarter with AI-powered planning.</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h2>📤 Upload Plot</h2>
+<p>Upload your land image and begin planning.</p>
+</div>
+
+<a href="/customize" class="dashboard-card ai-design-card">
+
+<div class="card-icon">🏠</div>
+
+<div class="card-content">
+
+    <h2>AI Designs</h2>
+
+    <p>
+        Customize your house and choose
+        exterior and interior designs.
+    </p>
+
+</div>
+
+
+</a>
+
+
+
+<div class="card">
+<h2>🧱 Material Cost</h2>
+<p>Estimate construction materials and pricing.</p>
+</div>
+
+<div class="card">
+<h2>👷 Designers</h2>
+<p>Find architects and interior designers.</p>
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="box">
+
+<h3>12</h3>
+
+<p>Projects</p>
+
+</div>
+
+<div class="box">
+
+<h3>35</h3>
+
+<p>Designs</p>
+
+</div>
+
+<div class="box">
+
+<h3>18</h3>
+
+<p>Designers</p>
+
+</div>
+
+<div class="box">
+
+<h3>₹25L</h3>
+
+<p>Estimated Budget</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script th:src="@{/js/dashboard.js}"></script>
+
+</body>
+
+</html>

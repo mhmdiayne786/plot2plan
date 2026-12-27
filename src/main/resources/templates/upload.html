@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Upload Plot | Plot2Plan</title>
+
+    <link rel="stylesheet" th:href="@{/css/upload.css}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Upload Your Plot</h1>
+
+<p>Provide your plot information to generate AI-based house plans.</p>
+
+<form>
+
+<div class="row">
+
+<div class="input-box">
+<label>Owner Name</label>
+<input type="text" placeholder="Enter your name">
+</div>
+
+<div class="input-box">
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Plot Length (ft)</label>
+<input type="number">
+</div>
+
+<div class="input-box">
+<label>Plot Width (ft)</label>
+<input type="number">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Budget (₹)</label>
+<input type="number">
+</div>
+
+<div class="input-box">
+<label>Floors</label>
+<select>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+</select>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>Bedrooms</label>
+<select>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4+</option>
+</select>
+</div>
+
+<div class="input-box">
+<label>Bathrooms</label>
+<select>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+</select>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+<label>House Style</label>
+
+<select>
+
+<option>Modern</option>
+
+<option>Luxury</option>
+
+<option>Minimalist</option>
+
+<option>Traditional</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+<label>Upload Plot Image</label>
+<input type="file" id="image">
+</div>
+
+</div>
+
+<button type="submit">
+Generate AI Plan
+</button>
+
+</form>
+
+</div>
+
+<script th:src="@{/js/upload.js}"></script>
+
+</body>
+
+</html>

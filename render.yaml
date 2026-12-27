@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: plot2plan
+    runtime: docker
+    plan: free

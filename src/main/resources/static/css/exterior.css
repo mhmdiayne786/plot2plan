@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+body {
+background: #f4f7fb;
+color: #1f2937;
+}
+
+/* NAVBAR */
+
+.navbar {
+padding: 18px 8%;
+background: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.logo {
+color: #172554;
+text-decoration: none;
+font-size: 27px;
+font-weight: 800;
+}
+
+.logo span {
+color: #2563eb;
+}
+
+.navbar nav {
+display: flex;
+gap: 25px;
+}
+
+.navbar nav a {
+color: #374151;
+text-decoration: none;
+font-weight: 600;
+}
+
+.navbar nav a:hover {
+color: #2563eb;
+}
+
+/* HERO */
+
+.hero {
+padding: 65px 20px;
+text-align: center;
+color: white;
+background: linear-gradient(135deg, #172554, #2563eb);
+}
+
+.hero h1 {
+font-size: 42px;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 17px;
+color: #dbeafe;
+}
+
+/* MAIN */
+
+.container {
+width: min(1150px, 92%);
+margin: 45px auto;
+}
+
+/* HOUSE SUMMARY */
+
+.summary {
+padding: 30px;
+margin-bottom: 45px;
+text-align: center;
+background: white;
+border-radius: 18px;
+box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.summary h2 {
+color: #172554;
+margin-bottom: 12px;
+}
+
+.summary p {
+color: #64748b;
+margin-bottom: 15px;
+}
+
+.summary h3 {
+color: #059669;
+font-size: 34px;
+}
+
+/* TITLE */
+
+.section-title {
+color: #172554;
+text-align: center;
+font-size: 30px;
+margin-bottom: 30px;
+}
+
+/* DESIGN CARDS */
+
+.design-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.design-card {
+overflow: hidden;
+background: white;
+border: 2px solid transparent;
+border-radius: 17px;
+box-shadow: 0 7px 22px rgba(15, 23, 42, 0.08);
+transition: 0.3s;
+}
+
+.design-card:hover {
+transform: translateY(-7px);
+box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
+}
+
+.design-card.selected {
+border-color: #2563eb;
+}
+
+.design-image {
+height: 180px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-size: 23px;
+font-weight: 800;
+}
+
+/* DESIGN COLOURS */
+
+.modern {
+background: linear-gradient(135deg, #334155, #64748b);
+}
+
+.villa {
+background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+.traditional {
+background: linear-gradient(135deg, #92400e, #d97706);
+}
+
+.luxury {
+background: linear-gradient(135deg, #4c1d95, #8b5cf6);
+}
+
+.duplex {
+background: linear-gradient(135deg, #065f46, #10b981);
+}
+
+.eco {
+background: linear-gradient(135deg, #166534, #65a30d);
+}
+
+/* CARD CONTENT */
+
+.design-card h3 {
+padding: 20px 20px 8px;
+color: #172554;
+}
+
+.design-card p {
+padding: 0 20px;
+color: #64748b;
+line-height: 1.6;
+min-height: 75px;
+}
+
+.design-card strong {
+display: block;
+padding: 10px 20px;
+color: #059669;
+}
+
+.design-card button {
+width: calc(100% - 40px);
+margin: 10px 20px 22px;
+padding: 13px;
+border: none;
+border-radius: 9px;
+color: white;
+background: #2563eb;
+font-size: 15px;
+font-weight: 700;
+cursor: pointer;
+}
+
+.design-card button:hover {
+background: #1d4ed8;
+}
+
+/* SELECTED BOX */
+
+.selected-box {
+margin: 50px 0;
+padding: 35px;
+text-align: center;
+background: white;
+border-radius: 18px;
+box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.selected-box h2 {
+color: #172554;
+margin-bottom: 15px;
+}
+
+.selected-box p {
+color: #475569;
+font-size: 17px;
+margin-bottom: 18px;
+}
+
+#updatedCost {
+color: #059669;
+font-size: 30px;
+}
+
+.next-btn {
+margin-top: 25px;
+padding: 16px 28px;
+border: none;
+border-radius: 10px;
+color: white;
+background: #2563eb;
+font-size: 16px;
+font-weight: 700;
+cursor: pointer;
+}
+
+.next-btn:hover {
+background: #1d4ed8;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+```
+.design-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+```
+
+}
+
+@media (max-width: 600px) {
+
+```
+.navbar {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.navbar nav {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 31px;
+}
+
+.design-grid {
+    grid-template-columns: 1fr;
+}
+```
+
+}

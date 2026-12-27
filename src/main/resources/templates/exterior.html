@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Exterior Designs | Plot2Plan</title>
+
+<link
+    rel="stylesheet"
+    href="/css/exterior.css"
+>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<a href="/" class="logo">
+    Plot<span>2Plan</span>
+</a>
+
+<nav>
+
+    <a href="/dashboard">
+        Dashboard
+    </a>
+
+    <a href="/customize">
+        Customize
+    </a>
+
+    <a href="/designs">
+        Designs
+    </a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+
+<h1>
+    Choose Your Exterior Design
+</h1>
+
+<p>
+    Select an exterior style that matches
+    your dream home.
+</p>
+
+
+</section>
+
+<main class="container">
+
+
+<div class="summary">
+
+    <h2>
+        Your Current House Estimate
+    </h2>
+
+    <p id="houseSummary">
+        Loading your selected house details...
+    </p>
+
+    <h3 id="houseCost">
+        ₹0
+    </h3>
+
+</div>
+
+
+<h2 class="section-title">
+
+    Professional Exterior Styles
+
+</h2>
+
+
+<div class="design-grid">
+
+
+    <div
+        class="design-card"
+        data-name="Modern Minimal"
+        data-price="500000"
+    >
+
+        <div class="design-image modern">
+
+            Modern Minimal
+
+        </div>
+
+        <h3>
+            Modern Minimal Home
+        </h3>
+
+        <p>
+            Clean lines, large windows
+            and a premium modern look.
+        </p>
+
+        <strong>
+            + ₹5,00,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="design-card"
+        data-name="Contemporary Villa"
+        data-price="750000"
+    >
+
+        <div class="design-image villa">
+
+            Contemporary Villa
+
+        </div>
+
+        <h3>
+            Contemporary Villa
+        </h3>
+
+        <p>
+            Stylish balconies,
+            glass sections and luxury details.
+        </p>
+
+        <strong>
+            + ₹7,50,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="design-card"
+        data-name="Traditional Indian"
+        data-price="400000"
+    >
+
+        <div class="design-image traditional">
+
+            Traditional Indian
+
+        </div>
+
+        <h3>
+            Traditional Indian Home
+        </h3>
+
+        <p>
+            Elegant Indian architecture
+            with warm exterior finishes.
+        </p>
+
+        <strong>
+            + ₹4,00,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="design-card"
+        data-name="Luxury Bungalow"
+        data-price="1200000"
+    >
+
+        <div class="design-image luxury">
+
+            Luxury Bungalow
+
+        </div>
+
+        <h3>
+            Luxury Bungalow
+        </h3>
+
+        <p>
+            Premium elevation,
+            stone finish and grand entrance.
+        </p>
+
+        <strong>
+            + ₹12,00,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="design-card"
+        data-name="Duplex Home"
+        data-price="650000"
+    >
+
+        <div class="design-image duplex">
+
+            Duplex Home
+
+        </div>
+
+        <h3>
+            Modern Duplex
+        </h3>
+
+        <p>
+            Two-floor layout with
+            balcony and premium elevation.
+        </p>
+
+        <strong>
+            + ₹6,50,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="design-card"
+        data-name="Eco Friendly Home"
+        data-price="550000"
+    >
+
+        <div class="design-image eco">
+
+            Eco Friendly Home
+
+        </div>
+
+        <h3>
+            Eco-Friendly Home
+        </h3>
+
+        <p>
+            Natural materials,
+            green spaces and energy efficiency.
+        </p>
+
+        <strong>
+            + ₹5,50,000
+        </strong>
+
+        <button
+            onclick="selectExterior(this)"
+        >
+
+            Select Design
+
+        </button>
+
+    </div>
+
+
+</div>
+
+
+<div class="selected-box">
+
+    <h2>
+        Selected Exterior
+    </h2>
+
+    <p id="selectedDesign">
+
+        No exterior design selected.
+
+    </p>
+
+    <h2 id="updatedCost">
+
+        Total: ₹0
+
+    </h2>
+
+    <button
+        class="next-btn"
+        onclick="continueToInterior()"
+    >
+
+        Continue to Interior Design →
+
+    </button>
+
+</div>
+
+
+</main>
+
+<script src="/js/exterior.js"></script>
+
+</body>
+
+</html>

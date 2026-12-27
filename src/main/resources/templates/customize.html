@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customize Your House | Plot2Plan</title>
+
+    <link rel="stylesheet" href="/css/customize.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="/" class="logo">
+        Plot<span>2</span>Plan
+    </a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/designs">Designs</a>
+        <a href="/materials">Materials</a>
+        <a href="/designers">Engineers</a>
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <h1>Customize Your Dream House</h1>
+
+    <p>
+        Modify your house structure according to your requirements.
+        Your estimated cost will update automatically.
+    </p>
+
+</section>
+
+
+<main class="customize-container">
+
+    <!-- HOUSE DETAILS -->
+
+    <section class="custom-card">
+
+        <h2>🏠 House Details</h2>
+
+        <div class="form-grid">
+
+            <div class="input-group">
+
+                <label>Plot Size</label>
+
+                <select id="plotSize">
+
+                    <option value="30x40">30 × 40 ft</option>
+
+                    <option value="30x50">30 × 50 ft</option>
+
+                    <option value="40x60">40 × 60 ft</option>
+
+                    <option value="50x80">50 × 80 ft</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>BHK</label>
+
+                <select id="bhk">
+
+                    <option value="2">2 BHK</option>
+
+                    <option value="3" selected>3 BHK</option>
+
+                    <option value="4">4 BHK</option>
+
+                    <option value="5">5 BHK</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Number of Floors</label>
+
+                <select id="floors">
+
+                    <option value="1">1 Floor</option>
+
+                    <option value="2" selected>2 Floors</option>
+
+                    <option value="3">3 Floors</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Bedrooms</label>
+
+                <input
+                    type="number"
+                    id="bedrooms"
+                    value="3"
+                    min="1"
+                    max="8">
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Bathrooms</label>
+
+                <input
+                    type="number"
+                    id="bathrooms"
+                    value="3"
+                    min="1"
+                    max="8">
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>Kitchen Type</label>
+
+                <select id="kitchen">
+
+                    <option value="normal">
+                        Normal Kitchen
+                    </option>
+
+                    <option value="modular" selected>
+                        Modular Kitchen
+                    </option>
+
+                    <option value="luxury">
+                        Luxury Modular Kitchen
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXTRA FEATURES -->
+
+    <section class="custom-card">
+
+        <h2>✨ Add or Remove Features</h2>
+
+        <div class="feature-grid">
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="balcony"
+                    checked>
+
+                <span>🌇 Balcony</span>
+
+                <small>+ ₹2,00,000</small>
+
+            </label>
+
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="parking"
+                    checked>
+
+                <span>🚗 Parking</span>
+
+                <small>+ ₹3,00,000</small>
+
+            </label>
+
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="garden">
+
+                <span>🌳 Garden</span>
+
+                <small>+ ₹1,50,000</small>
+
+            </label>
+
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="poojaRoom">
+
+                <span>🛕 Pooja Room</span>
+
+                <small>+ ₹1,00,000</small>
+
+            </label>
+
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="office">
+
+                <span>💻 Home Office</span>
+
+                <small>+ ₹1,50,000</small>
+
+            </label>
+
+
+            <label class="feature">
+
+                <input
+                    type="checkbox"
+                    id="terrace">
+
+                <span>🏡 Terrace Garden</span>
+
+                <small>+ ₹2,50,000</small>
+
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- COST -->
+
+    <section class="cost-card">
+
+        <h2>Estimated House Cost</h2>
+
+        <p class="cost-label">
+            Current estimated construction cost
+        </p>
+
+        <h1 id="totalCost">
+            ₹50,00,000
+        </h1>
+
+        <p>
+            This estimate will change when you modify
+            the house structure or features.
+        </p>
+
+    </section>
+
+
+    <!-- NEXT -->
+
+    <div class="next-section">
+
+       <button type="button" id="exteriorButton">
+    Save & Select Exterior Design →
+</button>
+
+
+<script src="/js/customize.js"></script>
+
+</body>
+</html>
+
+
+</button>
+
+    </div>
+
+</main>
+
+
+<script src="/js/customize.js"></script>
+
+</body>
+
+</html>

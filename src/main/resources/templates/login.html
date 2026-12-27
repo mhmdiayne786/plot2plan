@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+
+    <title>Plot2Plan | Login</title>
+
+    <link rel="stylesheet" th:href="@{/css/login.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <h1>Plot2Plan</h1>
+
+        <h2>Design Your Dream Home</h2>
+
+        <p>
+            Upload your land or plot and receive AI-powered
+            exterior, interior, material cost estimation,
+            professional designer suggestions and much more.
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <form>
+
+            <h2>Login</h2>
+
+            <input type="email"
+                   placeholder="Email Address">
+
+            <input type="password"
+                   placeholder="Password"
+                   id="password">
+
+            <button type="submit">
+                Login
+            </button>
+
+            <p>
+                Don't have an account?
+
+                <a th:href="@{/register}">
+                    Register
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/login.js}"></script>
+
+</body>
+</html>

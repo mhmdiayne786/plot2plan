@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+
+    <title>Plot2Plan | Register</title>
+
+    <link rel="stylesheet" th:href="@{/css/register.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <h1>Create Account</h1>
+
+        <p>
+            Join Plot2Plan and start designing your dream home with AI-powered planning,
+            professional architects, material estimation and much more.
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <form>
+
+            <h2>Register</h2>
+
+            <input type="text" placeholder="Full Name">
+
+            <input type="email" placeholder="Email">
+
+            <input type="tel" placeholder="Phone Number">
+
+            <input type="password" placeholder="Password">
+
+            <input type="password" placeholder="Confirm Password">
+
+            <select>
+
+                <option>User</option>
+
+                <option>Engineer</option>
+
+                <option>Interior Designer</option>
+
+                <option>Exterior Designer</option>
+
+            </select>
+
+            <button>Create Account</button>
+
+            <p>
+
+                Already have an account?
+
+                <a th:href="@{/login}">Login</a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/register.js}"></script>
+
+</body>
+</html>
